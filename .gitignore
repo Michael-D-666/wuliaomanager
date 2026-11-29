@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+backend/data/*.db
+backend/data/*.db-journal
+.pytest_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.log
+tmp/
+# UI 方案对比实验（含设计素材与 Chrome 临时缓存，不入库）
+ui-compare/
+
+# 密钥与环境变量
+.env
+.env.*
+*.pem
